@@ -1,7 +1,7 @@
 # AudioEnhancer
 A neural network capable of upsampling audio
 
-This is the code repository for the research at https://crimata.com/AIPost
+This is the code repository for the research at https://andrewgundersen.com/audio
 
 ## Usage
 
